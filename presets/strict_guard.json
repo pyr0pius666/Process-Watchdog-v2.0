@@ -1,0 +1,7 @@
+{
+  "name": "Strict Guard",
+  "max_ram_mb": 2000.0,
+  "max_cpu_pct": 70.0,
+  "max_temp_c": 78.0,
+  "auto_kill": true
+}

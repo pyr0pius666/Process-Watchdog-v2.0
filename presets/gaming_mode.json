@@ -1,0 +1,7 @@
+{
+  "name": "Gaming Mode",
+  "max_ram_mb": 5000.0,
+  "max_cpu_pct": 95.0,
+  "max_temp_c": 90.0,
+  "auto_kill": false
+}

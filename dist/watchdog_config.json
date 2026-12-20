@@ -1,0 +1,25 @@
+{
+  "active_preset": "Gaming Mode",
+  "max_ram_mb": 5000.0,
+  "max_cpu_pct": 95.0,
+  "max_temp_c": 90.0,
+  "simulated_temp_c": null,
+  "target_filter": "",
+  "auto_kill": false,
+  "hide_system_apps": false,
+  "stop_detecting_system_apps": false,
+  "sound_enabled": true,
+  "visual_enabled": true,
+  "ram_unit": "MB",
+  "cpu_unit": "cores",
+  "group_by_app": false,
+  "proc_scope": "All",
+  "whitelist": [
+    "explorer.exe",
+    "processwatchdog.exe",
+    "python.exe",
+    "pythonw.exe",
+    "system"
+  ],
+  "app_rules": {}
+}

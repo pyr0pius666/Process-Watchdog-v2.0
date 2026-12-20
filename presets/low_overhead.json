@@ -1,0 +1,7 @@
+{
+  "name": "Low Overhead",
+  "max_ram_mb": 4000.0,
+  "max_cpu_pct": 90.0,
+  "max_temp_c": 88.0,
+  "auto_kill": false
+}

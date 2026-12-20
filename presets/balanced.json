@@ -1,0 +1,7 @@
+{
+  "name": "Balanced",
+  "max_ram_mb": 3000.0,
+  "max_cpu_pct": 85.0,
+  "max_temp_c": 85.0,
+  "auto_kill": false
+}
